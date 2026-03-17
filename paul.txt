@@ -7,3 +7,5 @@ Personalized Travel Recommendation System
 1.3 Definitions, Acronyms, and Abbreviations
 1.4 References
 1.5 Overview of the Document
+
+Adding random to later discard or revert
